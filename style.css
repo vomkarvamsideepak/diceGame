@@ -1,0 +1,26 @@
+body{
+    background-color: gray;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+.player{
+    text-align: center;
+    display: inline-block;
+    margin-top: 170px;
+}
+
+h1{
+    text-align: center;
+}
+
+img{
+    width: 80%;
+}
+p{
+    font-size: 2rem;
+}
